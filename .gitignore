@@ -1,0 +1,19 @@
+# OS and editor metadata
+desktop.ini
+.DS_Store
+Thumbs.db
+*.asv
+
+# Local MATLAB/Python outputs
+*.mat
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
+# Legacy scratch files retained locally but not needed in the public repo
+archive/legacy-working-files/
+
+# Keep unpacked raw radar captures locally; publish the compressed archive instead.
+data/raw/radar-captures/
+data/raw/test-captures/
